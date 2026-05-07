@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(#0000009c,#0c24059a,#06470083),url("7rEubjchyPAjWoAHxSsG98T47k0f6E.jpg");
+    background-size: cover;
+    background-position: center;
+}
+.container{
+    width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container .box{
+    width: calc(25% - 20px);
+    text-align: center;
+    color: snow;
+    font-size: 50px;
+}
+.counter p{
+    font-size: 40px;
+    padding: 20px 0;
+}
+p{
+    font-size: 35px;
+}
